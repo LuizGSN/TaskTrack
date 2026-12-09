@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://tasktrack-api-hbju.onrender.com/:path*"
+    }
+  ]
+}
