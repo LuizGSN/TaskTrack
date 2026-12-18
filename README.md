@@ -6,6 +6,8 @@ Aplicação fullstack de gerenciamento de tarefas com API REST, filtros, priorid
 
 **Demonstração online:** https://task-track-client.vercel.app
 
+![TaskTrack — tela de tarefas](docs/images/tasktrack.png)
+
 ## ✨ Funcionalidades
 
 - **CRUD completo** — criar, listar, buscar, editar e excluir tarefas
