@@ -1,12 +1,10 @@
-# TaskTrack
+# TaskTrack — Gerenciador de tarefas fullstack
 
-> Aplicação fullstack de gerenciamento de tarefas com API REST, filtros, prioridades e interface React com dark mode.
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=for-the-badge&logo=postgresql) ![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite) ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker)
 
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=for-the-badge&logo=postgresql)
-![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite)
-![CSS](https://img.shields.io/badge/CSS-3-1572B6?style=for-the-badge&logo=css3)
+Aplicação fullstack de gerenciamento de tarefas com API REST, filtros, prioridades e interface React com dark mode.
+
+**Demonstração online:** https://task-track-client.vercel.app
 
 ## ✨ Funcionalidades
 
@@ -24,6 +22,15 @@
 
 > **Demonstração pública:** visitantes podem consultar tarefas de exemplo, mas não podem alterá-las. Cada conta mantém suas próprias tarefas privadas.
 
+## 🛠️ Tecnologias
+
+| Frontend | Backend | Banco/DevOps |
+|---|---|---|
+| React 19 | Node.js | PostgreSQL 17 |
+| Vite 7 | Express 5 | Docker Compose |
+| CSS | CORS | pg |
+| Lucide React | dotenv | Git |
+
 ## 🖥️ Demonstração
 
 A aplicação possui uma tela principal com formulário de criação, lista de tarefas e ações rápidas para concluir, editar e excluir.
@@ -36,22 +43,14 @@ Fluxo principal:
 4. Editar título e descrição.
 5. Excluir tarefa.
 
-## 🛠️ Tecnologias
+## 🚀 Como rodar
 
-| Frontend | Backend | Banco/DevOps |
-|---|---|---|
-| React 19 | Node.js | PostgreSQL 17 |
-| Vite 7 | Express 5 | Docker Compose |
-| CSS | CORS | pg |
-| Lucide React | dotenv | Git |
-
-## 📋 Pré-requisitos
+### Pré-requisitos
 
 - Node.js >= 20
 - npm
 - PostgreSQL instalado localmente ou Docker
-
-## 🚀 Instalação
+### Instalação
 
 ### 1. Clone o repositório
 
@@ -140,8 +139,7 @@ npm run db:seed:demo
 ```
 
 O comando não remove tarefas existentes; pode ser executado novamente para repor exemplos que tenham sido excluídos.
-
-## 🐳 Rodar com Docker
+### Rodar com Docker
 
 O projeto inclui um `docker-compose.yml` para subir o PostgreSQL com as credenciais padrão do `.env.example`.
 
@@ -150,8 +148,7 @@ docker compose up -d
 npm run db:migrate
 npm run dev
 ```
-
-## 📁 Estrutura do Projeto
+## 📁 Estrutura do projeto
 
 ```text
 todo-list-api/
@@ -181,7 +178,7 @@ todo-list-api/
         └── validation.js   # Validações de entrada
 ```
 
-## 🔌 API Endpoints
+## 🔌 API
 
 URL base local através do proxy Vite:
 
@@ -272,7 +269,7 @@ Prioridades aceitas:
 - `normal` — tarefa comum
 - `urgent` — tarefa urgente com destaque visual
 
-## ✅ Validações
+### ✅ Validações
 
 ### Corpo das requisições
 
@@ -294,7 +291,7 @@ Campos não previstos no corpo da requisição são rejeitados.
 - `sort` deve ser `createdAt`, `updatedAt`, `title`, `status` ou `priority`.
 - `order` deve ser `asc` ou `desc`.
 
-## 🧪 Exemplos de Uso
+### 🧪 Exemplos de uso
 
 Registre uma conta e salve a sessão em um cookie jar:
 
@@ -396,7 +393,7 @@ Resposta:
 204 No Content
 ```
 
-## ⚠️ Tratamento de Erros
+### ⚠️ Tratamento de erros
 
 Formato padrão:
 
@@ -421,6 +418,14 @@ Exemplo:
 {
   "errors": ["O título é obrigatório."]
 }
+```
+
+## 🧪 Testes
+
+```bash
+npm test
+npm run lint
+npm run build
 ```
 
 ## 🌐 Deploy
@@ -449,3 +454,9 @@ Este projeto foi desenvolvido para fins de desafio técnico.
 ---
 
 Desenvolvido por [Luiz Gonzaga](https://github.com/LuizGSN) — Estudante de Análise e Desenvolvimento de Sistemas
+
+## 👨‍💻 Autor
+
+Desenvolvido por **LuizGSN** — Suporte Técnico & Desenvolvimento Full Stack.
+
+[Portfólio](https://portfolio-luizgsn.vercel.app) · [GitHub](https://github.com/LuizGSN) · [LinkedIn](https://www.linkedin.com/in/luizgsn/)
